@@ -1,0 +1,20 @@
+{
+  "version": "hjepa-wasm-v1",
+  "name": "LargeCausalHJEPA-NoEMA",
+  "ema_used": false,
+  "trainable_params": 20789344,
+  "inference_params": 22050545,
+  "updates": 12200,
+  "sigreg_zstd": 0.593,
+  "shards": [
+    "w0.enc",
+    "w1.enc"
+  ],
+  "shard_bytes": [
+    22050572,
+    22050574
+  ],
+  "weights_sha256": "280071b106640974f99b76f92c55c13e64c867fb1b950c90ad68919f2e461154",
+  "wasm_sha256": "9a1f51abf05ccdcc1aea059f0156dc89becb9cd70dafa46996bc82c746f67bee",
+  "encrypted": true
+}

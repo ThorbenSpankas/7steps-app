@@ -1,0 +1,14 @@
+{
+  "name": "7steps · H-JEPA 20.8M",
+  "short_name": "7steps",
+  "lang": "de",
+  "display": "standalone",
+  "start_url": "./",
+  "scope": "./",
+  "background_color": "#050811",
+  "theme_color": "#050811",
+  "icons": [
+    { "src": "./icon192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./icon512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
