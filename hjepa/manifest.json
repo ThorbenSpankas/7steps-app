@@ -1,20 +1,32 @@
 {
-  "version": "hjepa-wasm-v1",
+  "version": "hjepa-wasm-v2",
   "name": "LargeCausalHJEPA-NoEMA",
   "ema_used": false,
-  "trainable_params": 20789344,
-  "inference_params": 22050545,
-  "updates": 12200,
-  "sigreg_zstd": 0.593,
+  "in_dim": 87,
+  "horizons_s": [
+    0.5,
+    5.0,
+    30.0,
+    180.0,
+    600.0,
+    1800.0
+  ],
+  "causal_pool": true,
+  "trainable_params": 29206304,
+  "inference_params": 31052027,
+  "updates": 7496,
+  "sigreg_zstd": 0.6521,
   "shards": [
     "w0.enc",
-    "w1.enc"
+    "w1.enc",
+    "w2.enc"
   ],
   "shard_bytes": [
-    22050572,
-    22050574
+    20701378,
+    20701378,
+    20701382
   ],
-  "weights_sha256": "280071b106640974f99b76f92c55c13e64c867fb1b950c90ad68919f2e461154",
-  "wasm_sha256": "9a1f51abf05ccdcc1aea059f0156dc89becb9cd70dafa46996bc82c746f67bee",
+  "weights_sha256": "f09c9da9e76920b58fc47f7cc66e71f8b50f6d9a239100b81c8f61b8d0959bff",
+  "wasm_sha256": "724f052d361e099a23eaae49b9bad7ea95be565b175eb6d9f3f723a502e1d206",
   "encrypted": true
 }
