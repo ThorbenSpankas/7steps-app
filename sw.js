@@ -1,4 +1,4 @@
-const SHELL_CACHE = '7steps-shell-v4'
+const SHELL_CACHE = '7steps-shell-v5'
 const CORE_URLS = ['./', './index.html', './manifest.webmanifest']
 
 self.addEventListener('install', (event) => {
@@ -32,8 +32,8 @@ self.addEventListener('fetch', (event) => {
   if (url.origin !== self.location.origin) return
   if (url.pathname.startsWith('/api/')) return
 
-  // Network-first for HTML/manifest, cache-first for hashed assets & WASM/weights
-  if (url.pathname.includes('/assets/') || url.pathname.includes('/hjepa/')) {
+  // Network-first for HTML/manifest/hjepa (IndexedDB caches versioned shards by sha256); cache-first ONLY for hashed /assets/
+  if (url.pathname.includes('/assets/')) {
     event.respondWith(
       caches.match(req).then(
         (hit) =>
