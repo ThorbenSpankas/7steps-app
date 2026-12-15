@@ -17,9 +17,9 @@
   "updates": 7496,
   "sigreg_zstd": 0.6521,
   "shards": [
-    "w0.enc",
-    "w1.enc",
-    "w2.enc"
+    "w0-f09c9da9e769.enc",
+    "w1-f09c9da9e769.enc",
+    "w2-f09c9da9e769.enc"
   ],
   "shard_bytes": [
     20701378,

@@ -1,4 +1,4 @@
-const SHELL_CACHE = '7steps-shell-v5'
+const SHELL_CACHE = '7steps-shell-v6'
 const CORE_URLS = ['./', './index.html', './manifest.webmanifest']
 
 self.addEventListener('install', (event) => {

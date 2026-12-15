@@ -2,8 +2,8 @@
   "salt": "ug/q491BkID0bZd/Iz7Y7g==",
   "wrappedKey": "vfy5a2D/3DXpp/rGSkDNL1APhSFDzg0uEOu3A0cWCaO+P3LmWNRq0kqK5pwlQi2MZvA/JetJpV6UuxpN",
   "shards": [
-    "w0.enc",
-    "w1.enc",
-    "w2.enc"
+    "w0-f09c9da9e769.enc",
+    "w1-f09c9da9e769.enc",
+    "w2-f09c9da9e769.enc"
   ]
 }
