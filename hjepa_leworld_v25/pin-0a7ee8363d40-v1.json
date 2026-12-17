@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "model_id": "leworld-v2.5",
+  "salt": "VAeqG2HRwu/KDbMFEpqKrQ==",
+  "wrappedKey": "f9hcEwo+vWocUJjx8u1AclrMu+BbNi+LDAwvqJySBs++zE0QRA46YovUIdAEcYW/J/GdxmkQySyUYiat",
+  "shards": [
+    "weights-0a7ee8363d40-s0.enc",
+    "weights-0a7ee8363d40-s1.enc"
+  ]
+}

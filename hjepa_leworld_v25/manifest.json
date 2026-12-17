@@ -1,0 +1,2554 @@
+{
+  "schema": "leworld-v2.5",
+  "name": "LeWorldModel V2.6 DP-Bellman (C_plus_dp_optimal_traj)",
+  "model_dir": "hjepa_leworld_v25/",
+  "trainable_params": 17241092,
+  "dp_head_params": 299151,
+  "v26_dp_bellman": true,
+  "weights_sha256": "0a7ee8363d405634e9c2d9b2221c42a130454a42a9b8f77311e6d03571a2f6b6",
+  "version": "0a7ee8363d40",
+  "total_bytes": 34482880,
+  "encrypted": true,
+  "shards": [
+    "weights-0a7ee8363d40-s0.enc",
+    "weights-0a7ee8363d40-s1.enc"
+  ],
+  "pin_file": "pin-0a7ee8363d40-v1.json",
+  "in_dim": 66,
+  "news_dim": 21,
+  "priv_dim": 38,
+  "action_dim": 24,
+  "horizons_s": [
+    0.5,
+    5,
+    30,
+    180,
+    600,
+    1800
+  ],
+  "sigreg_zstd": null,
+  "v25_features": {
+    "register_tokens": [
+      4,
+      2
+    ],
+    "csa2_landmarks_k": 64,
+    "wsp_rank": 16,
+    "fwp_rank": 16,
+    "planner": "v26_dp_bellman_q_causal_cusum"
+  },
+  "tensors": [
+    {
+      "name": "act_embed.0.bias",
+      "shape": [
+        256
+      ],
+      "offset": 0,
+      "bytes": 512
+    },
+    {
+      "name": "act_embed.0.weight",
+      "shape": [
+        256,
+        24
+      ],
+      "offset": 512,
+      "bytes": 12288
+    },
+    {
+      "name": "act_embed.2.bias",
+      "shape": [
+        256
+      ],
+      "offset": 12800,
+      "bytes": 512
+    },
+    {
+      "name": "act_embed.2.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset": 13312,
+      "bytes": 131072
+    },
+    {
+      "name": "ada_mod.bias",
+      "shape": [
+        768
+      ],
+      "offset": 144384,
+      "bytes": 1536
+    },
+    {
+      "name": "ada_mod.weight",
+      "shape": [
+        768,
+        256
+      ],
+      "offset": 145920,
+      "bytes": 393216
+    },
+    {
+      "name": "ada_norm.weight",
+      "shape": [
+        256
+      ],
+      "offset": 539136,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.anchor_down.weight",
+      "shape": [
+        16,
+        256
+      ],
+      "offset": 539648,
+      "bytes": 8192
+    },
+    {
+      "name": "backbone.anchor_up.weight",
+      "shape": [
+        256,
+        16
+      ],
+      "offset": 547840,
+      "bytes": 8192
+    },
+    {
+      "name": "backbone.encoder.down.bias",
+      "shape": [
+        256
+      ],
+      "offset": 556032,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.encoder.down.weight",
+      "shape": [
+        256,
+        512
+      ],
+      "offset": 556544,
+      "bytes": 262144
+    },
+    {
+      "name": "backbone.encoder.gate.bias",
+      "shape": [
+        512
+      ],
+      "offset": 818688,
+      "bytes": 1024
+    },
+    {
+      "name": "backbone.encoder.gate.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "offset": 819712,
+      "bytes": 262144
+    },
+    {
+      "name": "backbone.encoder.in_proj.bias",
+      "shape": [
+        256
+      ],
+      "offset": 1081856,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.encoder.in_proj.weight",
+      "shape": [
+        256,
+        66
+      ],
+      "offset": 1082368,
+      "bytes": 33792
+    },
+    {
+      "name": "backbone.encoder.norm1.weight",
+      "shape": [
+        256
+      ],
+      "offset": 1116160,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.encoder.norm2.weight",
+      "shape": [
+        256
+      ],
+      "offset": 1116672,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.encoder.out_proj.bias",
+      "shape": [
+        256
+      ],
+      "offset": 1117184,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.encoder.out_proj.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset": 1117696,
+      "bytes": 131072
+    },
+    {
+      "name": "backbone.encoder.up.bias",
+      "shape": [
+        512
+      ],
+      "offset": 1248768,
+      "bytes": 1024
+    },
+    {
+      "name": "backbone.encoder.up.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "offset": 1249792,
+      "bytes": 262144
+    },
+    {
+      "name": "backbone.landmark.k_proj.0.weight",
+      "shape": [
+        256
+      ],
+      "offset": 1511936,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.landmark.k_proj.1.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset": 1512448,
+      "bytes": 131072
+    },
+    {
+      "name": "backbone.landmark.out_proj.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset": 1643520,
+      "bytes": 131072
+    },
+    {
+      "name": "backbone.landmark.q_proj.0.weight",
+      "shape": [
+        256
+      ],
+      "offset": 1774592,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.landmark.q_proj.1.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset": 1775104,
+      "bytes": 131072
+    },
+    {
+      "name": "backbone.landmark.recency_bias",
+      "shape": [
+        14
+      ],
+      "offset": 1906176,
+      "bytes": 28
+    },
+    {
+      "name": "backbone.landmark.v_proj.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset": 1906204,
+      "bytes": 131072
+    },
+    {
+      "name": "backbone.landmark_fuse.0.weight",
+      "shape": [
+        512
+      ],
+      "offset": 2037276,
+      "bytes": 1024
+    },
+    {
+      "name": "backbone.landmark_fuse.1.bias",
+      "shape": [
+        256
+      ],
+      "offset": 2038300,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.landmark_fuse.1.weight",
+      "shape": [
+        256,
+        512
+      ],
+      "offset": 2038812,
+      "bytes": 262144
+    },
+    {
+      "name": "backbone.mask_token",
+      "shape": [
+        1,
+        1,
+        1,
+        256
+      ],
+      "offset": 2300956,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.news_adapter.weight",
+      "shape": [
+        256,
+        21
+      ],
+      "offset": 2301468,
+      "bytes": 10752
+    },
+    {
+      "name": "backbone.pool_mlps.0.0.weight",
+      "shape": [
+        768
+      ],
+      "offset": 2312220,
+      "bytes": 1536
+    },
+    {
+      "name": "backbone.pool_mlps.0.1.bias",
+      "shape": [
+        256
+      ],
+      "offset": 2313756,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.pool_mlps.0.1.weight",
+      "shape": [
+        256,
+        768
+      ],
+      "offset": 2314268,
+      "bytes": 393216
+    },
+    {
+      "name": "backbone.pool_mlps.0.3.bias",
+      "shape": [
+        256
+      ],
+      "offset": 2707484,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.pool_mlps.0.3.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset": 2707996,
+      "bytes": 131072
+    },
+    {
+      "name": "backbone.pool_mlps.1.0.weight",
+      "shape": [
+        768
+      ],
+      "offset": 2839068,
+      "bytes": 1536
+    },
+    {
+      "name": "backbone.pool_mlps.1.1.bias",
+      "shape": [
+        256
+      ],
+      "offset": 2840604,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.pool_mlps.1.1.weight",
+      "shape": [
+        256,
+        768
+      ],
+      "offset": 2841116,
+      "bytes": 393216
+    },
+    {
+      "name": "backbone.pool_mlps.1.3.bias",
+      "shape": [
+        256
+      ],
+      "offset": 3234332,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.pool_mlps.1.3.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset": 3234844,
+      "bytes": 131072
+    },
+    {
+      "name": "backbone.pool_mlps.2.0.weight",
+      "shape": [
+        768
+      ],
+      "offset": 3365916,
+      "bytes": 1536
+    },
+    {
+      "name": "backbone.pool_mlps.2.1.bias",
+      "shape": [
+        256
+      ],
+      "offset": 3367452,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.pool_mlps.2.1.weight",
+      "shape": [
+        256,
+        768
+      ],
+      "offset": 3367964,
+      "bytes": 393216
+    },
+    {
+      "name": "backbone.pool_mlps.2.3.bias",
+      "shape": [
+        256
+      ],
+      "offset": 3761180,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.pool_mlps.2.3.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset": 3761692,
+      "bytes": 131072
+    },
+    {
+      "name": "backbone.pool_mlps.3.0.weight",
+      "shape": [
+        768
+      ],
+      "offset": 3892764,
+      "bytes": 1536
+    },
+    {
+      "name": "backbone.pool_mlps.3.1.bias",
+      "shape": [
+        256
+      ],
+      "offset": 3894300,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.pool_mlps.3.1.weight",
+      "shape": [
+        256,
+        768
+      ],
+      "offset": 3894812,
+      "bytes": 393216
+    },
+    {
+      "name": "backbone.pool_mlps.3.3.bias",
+      "shape": [
+        256
+      ],
+      "offset": 4288028,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.pool_mlps.3.3.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset": 4288540,
+      "bytes": 131072
+    },
+    {
+      "name": "backbone.pool_mlps.4.0.weight",
+      "shape": [
+        768
+      ],
+      "offset": 4419612,
+      "bytes": 1536
+    },
+    {
+      "name": "backbone.pool_mlps.4.1.bias",
+      "shape": [
+        256
+      ],
+      "offset": 4421148,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.pool_mlps.4.1.weight",
+      "shape": [
+        256,
+        768
+      ],
+      "offset": 4421660,
+      "bytes": 393216
+    },
+    {
+      "name": "backbone.pool_mlps.4.3.bias",
+      "shape": [
+        256
+      ],
+      "offset": 4814876,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.pool_mlps.4.3.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset": 4815388,
+      "bytes": 131072
+    },
+    {
+      "name": "backbone.scale_blocks.0.0.f_down.weight",
+      "shape": [
+        256,
+        704
+      ],
+      "offset": 4946460,
+      "bytes": 360448
+    },
+    {
+      "name": "backbone.scale_blocks.0.0.f_gate.weight",
+      "shape": [
+        704,
+        256
+      ],
+      "offset": 5306908,
+      "bytes": 360448
+    },
+    {
+      "name": "backbone.scale_blocks.0.0.f_norm.weight",
+      "shape": [
+        256
+      ],
+      "offset": 5667356,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.scale_blocks.0.0.f_up.weight",
+      "shape": [
+        704,
+        256
+      ],
+      "offset": 5667868,
+      "bytes": 360448
+    },
+    {
+      "name": "backbone.scale_blocks.0.0.m_attn.m_attn.norm.weight",
+      "shape": [
+        256
+      ],
+      "offset": 6028316,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.scale_blocks.0.0.m_attn.m_attn.proj.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset": 6028828,
+      "bytes": 131072
+    },
+    {
+      "name": "backbone.scale_blocks.0.0.m_attn.m_attn.qkv.weight",
+      "shape": [
+        768,
+        256
+      ],
+      "offset": 6159900,
+      "bytes": 393216
+    },
+    {
+      "name": "backbone.scale_blocks.0.0.m_attn.reg_slots",
+      "shape": [
+        1,
+        1,
+        2,
+        256
+      ],
+      "offset": 6553116,
+      "bytes": 1024
+    },
+    {
+      "name": "backbone.scale_blocks.0.0.t_norm.weight",
+      "shape": [
+        256
+      ],
+      "offset": 6554140,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.scale_blocks.0.0.t_proj.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset": 6554652,
+      "bytes": 131072
+    },
+    {
+      "name": "backbone.scale_blocks.0.0.t_qkv.weight",
+      "shape": [
+        768,
+        256
+      ],
+      "offset": 6685724,
+      "bytes": 393216
+    },
+    {
+      "name": "backbone.scale_blocks.0.0.t_reg",
+      "shape": [
+        1,
+        4,
+        256
+      ],
+      "offset": 7078940,
+      "bytes": 2048
+    },
+    {
+      "name": "backbone.scale_blocks.0.1.f_down.weight",
+      "shape": [
+        256,
+        704
+      ],
+      "offset": 7080988,
+      "bytes": 360448
+    },
+    {
+      "name": "backbone.scale_blocks.0.1.f_gate.weight",
+      "shape": [
+        704,
+        256
+      ],
+      "offset": 7441436,
+      "bytes": 360448
+    },
+    {
+      "name": "backbone.scale_blocks.0.1.f_norm.weight",
+      "shape": [
+        256
+      ],
+      "offset": 7801884,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.scale_blocks.0.1.f_up.weight",
+      "shape": [
+        704,
+        256
+      ],
+      "offset": 7802396,
+      "bytes": 360448
+    },
+    {
+      "name": "backbone.scale_blocks.0.1.m_attn.m_attn.norm.weight",
+      "shape": [
+        256
+      ],
+      "offset": 8162844,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.scale_blocks.0.1.m_attn.m_attn.proj.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset": 8163356,
+      "bytes": 131072
+    },
+    {
+      "name": "backbone.scale_blocks.0.1.m_attn.m_attn.qkv.weight",
+      "shape": [
+        768,
+        256
+      ],
+      "offset": 8294428,
+      "bytes": 393216
+    },
+    {
+      "name": "backbone.scale_blocks.0.1.m_attn.reg_slots",
+      "shape": [
+        1,
+        1,
+        2,
+        256
+      ],
+      "offset": 8687644,
+      "bytes": 1024
+    },
+    {
+      "name": "backbone.scale_blocks.0.1.t_norm.weight",
+      "shape": [
+        256
+      ],
+      "offset": 8688668,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.scale_blocks.0.1.t_proj.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset": 8689180,
+      "bytes": 131072
+    },
+    {
+      "name": "backbone.scale_blocks.0.1.t_qkv.weight",
+      "shape": [
+        768,
+        256
+      ],
+      "offset": 8820252,
+      "bytes": 393216
+    },
+    {
+      "name": "backbone.scale_blocks.0.1.t_reg",
+      "shape": [
+        1,
+        4,
+        256
+      ],
+      "offset": 9213468,
+      "bytes": 2048
+    },
+    {
+      "name": "backbone.scale_blocks.0.2.f_down.weight",
+      "shape": [
+        256,
+        704
+      ],
+      "offset": 9215516,
+      "bytes": 360448
+    },
+    {
+      "name": "backbone.scale_blocks.0.2.f_gate.weight",
+      "shape": [
+        704,
+        256
+      ],
+      "offset": 9575964,
+      "bytes": 360448
+    },
+    {
+      "name": "backbone.scale_blocks.0.2.f_norm.weight",
+      "shape": [
+        256
+      ],
+      "offset": 9936412,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.scale_blocks.0.2.f_up.weight",
+      "shape": [
+        704,
+        256
+      ],
+      "offset": 9936924,
+      "bytes": 360448
+    },
+    {
+      "name": "backbone.scale_blocks.0.2.m_attn.m_attn.norm.weight",
+      "shape": [
+        256
+      ],
+      "offset": 10297372,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.scale_blocks.0.2.m_attn.m_attn.proj.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset": 10297884,
+      "bytes": 131072
+    },
+    {
+      "name": "backbone.scale_blocks.0.2.m_attn.m_attn.qkv.weight",
+      "shape": [
+        768,
+        256
+      ],
+      "offset": 10428956,
+      "bytes": 393216
+    },
+    {
+      "name": "backbone.scale_blocks.0.2.m_attn.reg_slots",
+      "shape": [
+        1,
+        1,
+        2,
+        256
+      ],
+      "offset": 10822172,
+      "bytes": 1024
+    },
+    {
+      "name": "backbone.scale_blocks.0.2.t_norm.weight",
+      "shape": [
+        256
+      ],
+      "offset": 10823196,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.scale_blocks.0.2.t_proj.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset": 10823708,
+      "bytes": 131072
+    },
+    {
+      "name": "backbone.scale_blocks.0.2.t_qkv.weight",
+      "shape": [
+        768,
+        256
+      ],
+      "offset": 10954780,
+      "bytes": 393216
+    },
+    {
+      "name": "backbone.scale_blocks.0.2.t_reg",
+      "shape": [
+        1,
+        4,
+        256
+      ],
+      "offset": 11347996,
+      "bytes": 2048
+    },
+    {
+      "name": "backbone.scale_blocks.0.3.f_down.weight",
+      "shape": [
+        256,
+        704
+      ],
+      "offset": 11350044,
+      "bytes": 360448
+    },
+    {
+      "name": "backbone.scale_blocks.0.3.f_gate.weight",
+      "shape": [
+        704,
+        256
+      ],
+      "offset": 11710492,
+      "bytes": 360448
+    },
+    {
+      "name": "backbone.scale_blocks.0.3.f_norm.weight",
+      "shape": [
+        256
+      ],
+      "offset": 12070940,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.scale_blocks.0.3.f_up.weight",
+      "shape": [
+        704,
+        256
+      ],
+      "offset": 12071452,
+      "bytes": 360448
+    },
+    {
+      "name": "backbone.scale_blocks.0.3.m_attn.m_attn.norm.weight",
+      "shape": [
+        256
+      ],
+      "offset": 12431900,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.scale_blocks.0.3.m_attn.m_attn.proj.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset": 12432412,
+      "bytes": 131072
+    },
+    {
+      "name": "backbone.scale_blocks.0.3.m_attn.m_attn.qkv.weight",
+      "shape": [
+        768,
+        256
+      ],
+      "offset": 12563484,
+      "bytes": 393216
+    },
+    {
+      "name": "backbone.scale_blocks.0.3.m_attn.reg_slots",
+      "shape": [
+        1,
+        1,
+        2,
+        256
+      ],
+      "offset": 12956700,
+      "bytes": 1024
+    },
+    {
+      "name": "backbone.scale_blocks.0.3.t_norm.weight",
+      "shape": [
+        256
+      ],
+      "offset": 12957724,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.scale_blocks.0.3.t_proj.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset": 12958236,
+      "bytes": 131072
+    },
+    {
+      "name": "backbone.scale_blocks.0.3.t_qkv.weight",
+      "shape": [
+        768,
+        256
+      ],
+      "offset": 13089308,
+      "bytes": 393216
+    },
+    {
+      "name": "backbone.scale_blocks.0.3.t_reg",
+      "shape": [
+        1,
+        4,
+        256
+      ],
+      "offset": 13482524,
+      "bytes": 2048
+    },
+    {
+      "name": "backbone.scale_blocks.1.0.f_down.weight",
+      "shape": [
+        256,
+        704
+      ],
+      "offset": 13484572,
+      "bytes": 360448
+    },
+    {
+      "name": "backbone.scale_blocks.1.0.f_gate.weight",
+      "shape": [
+        704,
+        256
+      ],
+      "offset": 13845020,
+      "bytes": 360448
+    },
+    {
+      "name": "backbone.scale_blocks.1.0.f_norm.weight",
+      "shape": [
+        256
+      ],
+      "offset": 14205468,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.scale_blocks.1.0.f_up.weight",
+      "shape": [
+        704,
+        256
+      ],
+      "offset": 14205980,
+      "bytes": 360448
+    },
+    {
+      "name": "backbone.scale_blocks.1.0.m_attn.m_attn.norm.weight",
+      "shape": [
+        256
+      ],
+      "offset": 14566428,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.scale_blocks.1.0.m_attn.m_attn.proj.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset": 14566940,
+      "bytes": 131072
+    },
+    {
+      "name": "backbone.scale_blocks.1.0.m_attn.m_attn.qkv.weight",
+      "shape": [
+        768,
+        256
+      ],
+      "offset": 14698012,
+      "bytes": 393216
+    },
+    {
+      "name": "backbone.scale_blocks.1.0.m_attn.reg_slots",
+      "shape": [
+        1,
+        1,
+        2,
+        256
+      ],
+      "offset": 15091228,
+      "bytes": 1024
+    },
+    {
+      "name": "backbone.scale_blocks.1.0.t_norm.weight",
+      "shape": [
+        256
+      ],
+      "offset": 15092252,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.scale_blocks.1.0.t_proj.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset": 15092764,
+      "bytes": 131072
+    },
+    {
+      "name": "backbone.scale_blocks.1.0.t_qkv.weight",
+      "shape": [
+        768,
+        256
+      ],
+      "offset": 15223836,
+      "bytes": 393216
+    },
+    {
+      "name": "backbone.scale_blocks.1.0.t_reg",
+      "shape": [
+        1,
+        4,
+        256
+      ],
+      "offset": 15617052,
+      "bytes": 2048
+    },
+    {
+      "name": "backbone.scale_blocks.1.1.f_down.weight",
+      "shape": [
+        256,
+        704
+      ],
+      "offset": 15619100,
+      "bytes": 360448
+    },
+    {
+      "name": "backbone.scale_blocks.1.1.f_gate.weight",
+      "shape": [
+        704,
+        256
+      ],
+      "offset": 15979548,
+      "bytes": 360448
+    },
+    {
+      "name": "backbone.scale_blocks.1.1.f_norm.weight",
+      "shape": [
+        256
+      ],
+      "offset": 16339996,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.scale_blocks.1.1.f_up.weight",
+      "shape": [
+        704,
+        256
+      ],
+      "offset": 16340508,
+      "bytes": 360448
+    },
+    {
+      "name": "backbone.scale_blocks.1.1.m_attn.m_attn.norm.weight",
+      "shape": [
+        256
+      ],
+      "offset": 16700956,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.scale_blocks.1.1.m_attn.m_attn.proj.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset": 16701468,
+      "bytes": 131072
+    },
+    {
+      "name": "backbone.scale_blocks.1.1.m_attn.m_attn.qkv.weight",
+      "shape": [
+        768,
+        256
+      ],
+      "offset": 16832540,
+      "bytes": 393216
+    },
+    {
+      "name": "backbone.scale_blocks.1.1.m_attn.reg_slots",
+      "shape": [
+        1,
+        1,
+        2,
+        256
+      ],
+      "offset": 17225756,
+      "bytes": 1024
+    },
+    {
+      "name": "backbone.scale_blocks.1.1.t_norm.weight",
+      "shape": [
+        256
+      ],
+      "offset": 17226780,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.scale_blocks.1.1.t_proj.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset": 17227292,
+      "bytes": 131072
+    },
+    {
+      "name": "backbone.scale_blocks.1.1.t_qkv.weight",
+      "shape": [
+        768,
+        256
+      ],
+      "offset": 17358364,
+      "bytes": 393216
+    },
+    {
+      "name": "backbone.scale_blocks.1.1.t_reg",
+      "shape": [
+        1,
+        4,
+        256
+      ],
+      "offset": 17751580,
+      "bytes": 2048
+    },
+    {
+      "name": "backbone.scale_blocks.2.0.f_down.weight",
+      "shape": [
+        256,
+        704
+      ],
+      "offset": 17753628,
+      "bytes": 360448
+    },
+    {
+      "name": "backbone.scale_blocks.2.0.f_gate.weight",
+      "shape": [
+        704,
+        256
+      ],
+      "offset": 18114076,
+      "bytes": 360448
+    },
+    {
+      "name": "backbone.scale_blocks.2.0.f_norm.weight",
+      "shape": [
+        256
+      ],
+      "offset": 18474524,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.scale_blocks.2.0.f_up.weight",
+      "shape": [
+        704,
+        256
+      ],
+      "offset": 18475036,
+      "bytes": 360448
+    },
+    {
+      "name": "backbone.scale_blocks.2.0.m_attn.m_attn.norm.weight",
+      "shape": [
+        256
+      ],
+      "offset": 18835484,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.scale_blocks.2.0.m_attn.m_attn.proj.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset": 18835996,
+      "bytes": 131072
+    },
+    {
+      "name": "backbone.scale_blocks.2.0.m_attn.m_attn.qkv.weight",
+      "shape": [
+        768,
+        256
+      ],
+      "offset": 18967068,
+      "bytes": 393216
+    },
+    {
+      "name": "backbone.scale_blocks.2.0.m_attn.reg_slots",
+      "shape": [
+        1,
+        1,
+        2,
+        256
+      ],
+      "offset": 19360284,
+      "bytes": 1024
+    },
+    {
+      "name": "backbone.scale_blocks.2.0.t_norm.weight",
+      "shape": [
+        256
+      ],
+      "offset": 19361308,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.scale_blocks.2.0.t_proj.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset": 19361820,
+      "bytes": 131072
+    },
+    {
+      "name": "backbone.scale_blocks.2.0.t_qkv.weight",
+      "shape": [
+        768,
+        256
+      ],
+      "offset": 19492892,
+      "bytes": 393216
+    },
+    {
+      "name": "backbone.scale_blocks.2.0.t_reg",
+      "shape": [
+        1,
+        4,
+        256
+      ],
+      "offset": 19886108,
+      "bytes": 2048
+    },
+    {
+      "name": "backbone.scale_blocks.2.1.f_down.weight",
+      "shape": [
+        256,
+        704
+      ],
+      "offset": 19888156,
+      "bytes": 360448
+    },
+    {
+      "name": "backbone.scale_blocks.2.1.f_gate.weight",
+      "shape": [
+        704,
+        256
+      ],
+      "offset": 20248604,
+      "bytes": 360448
+    },
+    {
+      "name": "backbone.scale_blocks.2.1.f_norm.weight",
+      "shape": [
+        256
+      ],
+      "offset": 20609052,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.scale_blocks.2.1.f_up.weight",
+      "shape": [
+        704,
+        256
+      ],
+      "offset": 20609564,
+      "bytes": 360448
+    },
+    {
+      "name": "backbone.scale_blocks.2.1.m_attn.m_attn.norm.weight",
+      "shape": [
+        256
+      ],
+      "offset": 20970012,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.scale_blocks.2.1.m_attn.m_attn.proj.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset": 20970524,
+      "bytes": 131072
+    },
+    {
+      "name": "backbone.scale_blocks.2.1.m_attn.m_attn.qkv.weight",
+      "shape": [
+        768,
+        256
+      ],
+      "offset": 21101596,
+      "bytes": 393216
+    },
+    {
+      "name": "backbone.scale_blocks.2.1.m_attn.reg_slots",
+      "shape": [
+        1,
+        1,
+        2,
+        256
+      ],
+      "offset": 21494812,
+      "bytes": 1024
+    },
+    {
+      "name": "backbone.scale_blocks.2.1.t_norm.weight",
+      "shape": [
+        256
+      ],
+      "offset": 21495836,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.scale_blocks.2.1.t_proj.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset": 21496348,
+      "bytes": 131072
+    },
+    {
+      "name": "backbone.scale_blocks.2.1.t_qkv.weight",
+      "shape": [
+        768,
+        256
+      ],
+      "offset": 21627420,
+      "bytes": 393216
+    },
+    {
+      "name": "backbone.scale_blocks.2.1.t_reg",
+      "shape": [
+        1,
+        4,
+        256
+      ],
+      "offset": 22020636,
+      "bytes": 2048
+    },
+    {
+      "name": "backbone.scale_blocks.3.0.f_down.weight",
+      "shape": [
+        256,
+        704
+      ],
+      "offset": 22022684,
+      "bytes": 360448
+    },
+    {
+      "name": "backbone.scale_blocks.3.0.f_gate.weight",
+      "shape": [
+        704,
+        256
+      ],
+      "offset": 22383132,
+      "bytes": 360448
+    },
+    {
+      "name": "backbone.scale_blocks.3.0.f_norm.weight",
+      "shape": [
+        256
+      ],
+      "offset": 22743580,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.scale_blocks.3.0.f_up.weight",
+      "shape": [
+        704,
+        256
+      ],
+      "offset": 22744092,
+      "bytes": 360448
+    },
+    {
+      "name": "backbone.scale_blocks.3.0.m_attn.m_attn.norm.weight",
+      "shape": [
+        256
+      ],
+      "offset": 23104540,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.scale_blocks.3.0.m_attn.m_attn.proj.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset": 23105052,
+      "bytes": 131072
+    },
+    {
+      "name": "backbone.scale_blocks.3.0.m_attn.m_attn.qkv.weight",
+      "shape": [
+        768,
+        256
+      ],
+      "offset": 23236124,
+      "bytes": 393216
+    },
+    {
+      "name": "backbone.scale_blocks.3.0.m_attn.reg_slots",
+      "shape": [
+        1,
+        1,
+        2,
+        256
+      ],
+      "offset": 23629340,
+      "bytes": 1024
+    },
+    {
+      "name": "backbone.scale_blocks.3.0.t_norm.weight",
+      "shape": [
+        256
+      ],
+      "offset": 23630364,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.scale_blocks.3.0.t_proj.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset": 23630876,
+      "bytes": 131072
+    },
+    {
+      "name": "backbone.scale_blocks.3.0.t_qkv.weight",
+      "shape": [
+        768,
+        256
+      ],
+      "offset": 23761948,
+      "bytes": 393216
+    },
+    {
+      "name": "backbone.scale_blocks.3.0.t_reg",
+      "shape": [
+        1,
+        4,
+        256
+      ],
+      "offset": 24155164,
+      "bytes": 2048
+    },
+    {
+      "name": "backbone.scale_blocks.4.0.f_down.weight",
+      "shape": [
+        256,
+        704
+      ],
+      "offset": 24157212,
+      "bytes": 360448
+    },
+    {
+      "name": "backbone.scale_blocks.4.0.f_gate.weight",
+      "shape": [
+        704,
+        256
+      ],
+      "offset": 24517660,
+      "bytes": 360448
+    },
+    {
+      "name": "backbone.scale_blocks.4.0.f_norm.weight",
+      "shape": [
+        256
+      ],
+      "offset": 24878108,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.scale_blocks.4.0.f_up.weight",
+      "shape": [
+        704,
+        256
+      ],
+      "offset": 24878620,
+      "bytes": 360448
+    },
+    {
+      "name": "backbone.scale_blocks.4.0.m_attn.m_attn.norm.weight",
+      "shape": [
+        256
+      ],
+      "offset": 25239068,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.scale_blocks.4.0.m_attn.m_attn.proj.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset": 25239580,
+      "bytes": 131072
+    },
+    {
+      "name": "backbone.scale_blocks.4.0.m_attn.m_attn.qkv.weight",
+      "shape": [
+        768,
+        256
+      ],
+      "offset": 25370652,
+      "bytes": 393216
+    },
+    {
+      "name": "backbone.scale_blocks.4.0.m_attn.reg_slots",
+      "shape": [
+        1,
+        1,
+        2,
+        256
+      ],
+      "offset": 25763868,
+      "bytes": 1024
+    },
+    {
+      "name": "backbone.scale_blocks.4.0.t_norm.weight",
+      "shape": [
+        256
+      ],
+      "offset": 25764892,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.scale_blocks.4.0.t_proj.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset": 25765404,
+      "bytes": 131072
+    },
+    {
+      "name": "backbone.scale_blocks.4.0.t_qkv.weight",
+      "shape": [
+        768,
+        256
+      ],
+      "offset": 25896476,
+      "bytes": 393216
+    },
+    {
+      "name": "backbone.scale_blocks.4.0.t_reg",
+      "shape": [
+        1,
+        4,
+        256
+      ],
+      "offset": 26289692,
+      "bytes": 2048
+    },
+    {
+      "name": "backbone.scale_blocks.5.0.f_down.weight",
+      "shape": [
+        256,
+        704
+      ],
+      "offset": 26291740,
+      "bytes": 360448
+    },
+    {
+      "name": "backbone.scale_blocks.5.0.f_gate.weight",
+      "shape": [
+        704,
+        256
+      ],
+      "offset": 26652188,
+      "bytes": 360448
+    },
+    {
+      "name": "backbone.scale_blocks.5.0.f_norm.weight",
+      "shape": [
+        256
+      ],
+      "offset": 27012636,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.scale_blocks.5.0.f_up.weight",
+      "shape": [
+        704,
+        256
+      ],
+      "offset": 27013148,
+      "bytes": 360448
+    },
+    {
+      "name": "backbone.scale_blocks.5.0.m_attn.m_attn.norm.weight",
+      "shape": [
+        256
+      ],
+      "offset": 27373596,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.scale_blocks.5.0.m_attn.m_attn.proj.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset": 27374108,
+      "bytes": 131072
+    },
+    {
+      "name": "backbone.scale_blocks.5.0.m_attn.m_attn.qkv.weight",
+      "shape": [
+        768,
+        256
+      ],
+      "offset": 27505180,
+      "bytes": 393216
+    },
+    {
+      "name": "backbone.scale_blocks.5.0.m_attn.reg_slots",
+      "shape": [
+        1,
+        1,
+        2,
+        256
+      ],
+      "offset": 27898396,
+      "bytes": 1024
+    },
+    {
+      "name": "backbone.scale_blocks.5.0.t_norm.weight",
+      "shape": [
+        256
+      ],
+      "offset": 27899420,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.scale_blocks.5.0.t_proj.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset": 27899932,
+      "bytes": 131072
+    },
+    {
+      "name": "backbone.scale_blocks.5.0.t_qkv.weight",
+      "shape": [
+        768,
+        256
+      ],
+      "offset": 28031004,
+      "bytes": 393216
+    },
+    {
+      "name": "backbone.scale_blocks.5.0.t_reg",
+      "shape": [
+        1,
+        4,
+        256
+      ],
+      "offset": 28424220,
+      "bytes": 2048
+    },
+    {
+      "name": "backbone.scale_heads.0.bias",
+      "shape": [
+        256
+      ],
+      "offset": 28426268,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.scale_heads.0.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset": 28426780,
+      "bytes": 131072
+    },
+    {
+      "name": "backbone.scale_heads.1.bias",
+      "shape": [
+        256
+      ],
+      "offset": 28557852,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.scale_heads.1.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset": 28558364,
+      "bytes": 131072
+    },
+    {
+      "name": "backbone.scale_heads.2.bias",
+      "shape": [
+        256
+      ],
+      "offset": 28689436,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.scale_heads.2.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset": 28689948,
+      "bytes": 131072
+    },
+    {
+      "name": "backbone.scale_heads.3.bias",
+      "shape": [
+        256
+      ],
+      "offset": 28821020,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.scale_heads.3.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset": 28821532,
+      "bytes": 131072
+    },
+    {
+      "name": "backbone.scale_heads.4.bias",
+      "shape": [
+        256
+      ],
+      "offset": 28952604,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.scale_heads.4.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset": 28953116,
+      "bytes": 131072
+    },
+    {
+      "name": "backbone.scale_heads.5.bias",
+      "shape": [
+        256
+      ],
+      "offset": 29084188,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.scale_heads.5.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset": 29084700,
+      "bytes": 131072
+    },
+    {
+      "name": "backbone.scale_norms.0.weight",
+      "shape": [
+        256
+      ],
+      "offset": 29215772,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.scale_norms.1.weight",
+      "shape": [
+        256
+      ],
+      "offset": 29216284,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.scale_norms.2.weight",
+      "shape": [
+        256
+      ],
+      "offset": 29216796,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.scale_norms.3.weight",
+      "shape": [
+        256
+      ],
+      "offset": 29217308,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.scale_norms.4.weight",
+      "shape": [
+        256
+      ],
+      "offset": 29217820,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.scale_norms.5.weight",
+      "shape": [
+        256
+      ],
+      "offset": 29218332,
+      "bytes": 512
+    },
+    {
+      "name": "backbone.sigreg.phi",
+      "shape": [
+        17
+      ],
+      "offset": 29218844,
+      "bytes": 34
+    },
+    {
+      "name": "backbone.sigreg.t",
+      "shape": [
+        17
+      ],
+      "offset": 29218878,
+      "bytes": 34
+    },
+    {
+      "name": "backbone.sigreg.weights",
+      "shape": [
+        17
+      ],
+      "offset": 29218912,
+      "bytes": 34
+    },
+    {
+      "name": "backbone.skills.weight",
+      "shape": [
+        3,
+        5
+      ],
+      "offset": 29218946,
+      "bytes": 30
+    },
+    {
+      "name": "cross_mkt.m_attn.norm.weight",
+      "shape": [
+        256
+      ],
+      "offset": 29218976,
+      "bytes": 512
+    },
+    {
+      "name": "cross_mkt.m_attn.proj.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset": 29219488,
+      "bytes": 131072
+    },
+    {
+      "name": "cross_mkt.m_attn.qkv.weight",
+      "shape": [
+        768,
+        256
+      ],
+      "offset": 29350560,
+      "bytes": 393216
+    },
+    {
+      "name": "cross_mkt.reg_slots",
+      "shape": [
+        1,
+        1,
+        2,
+        256
+      ],
+      "offset": 29743776,
+      "bytes": 1024
+    },
+    {
+      "name": "f_down.weight",
+      "shape": [
+        256,
+        640
+      ],
+      "offset": 29744800,
+      "bytes": 327680
+    },
+    {
+      "name": "f_gate.weight",
+      "shape": [
+        640,
+        256
+      ],
+      "offset": 30072480,
+      "bytes": 327680
+    },
+    {
+      "name": "f_norm.weight",
+      "shape": [
+        256
+      ],
+      "offset": 30400160,
+      "bytes": 512
+    },
+    {
+      "name": "f_up.weight",
+      "shape": [
+        640,
+        256
+      ],
+      "offset": 30400672,
+      "bytes": 327680
+    },
+    {
+      "name": "fwp.beta_proj.bias",
+      "shape": [
+        1
+      ],
+      "offset": 30728352,
+      "bytes": 2
+    },
+    {
+      "name": "fwp.beta_proj.weight",
+      "shape": [
+        1,
+        256
+      ],
+      "offset": 30728354,
+      "bytes": 512
+    },
+    {
+      "name": "fwp.key_proj.weight",
+      "shape": [
+        15,
+        256
+      ],
+      "offset": 30728866,
+      "bytes": 7680
+    },
+    {
+      "name": "fwp.tau_raw",
+      "shape": [],
+      "offset": 30736546,
+      "bytes": 2
+    },
+    {
+      "name": "gate_proj.bias",
+      "shape": [
+        256
+      ],
+      "offset": 30736548,
+      "bytes": 512
+    },
+    {
+      "name": "gate_proj.weight",
+      "shape": [
+        256,
+        512
+      ],
+      "offset": 30737060,
+      "bytes": 262144
+    },
+    {
+      "name": "joint_fuse.bias",
+      "shape": [
+        256
+      ],
+      "offset": 30999204,
+      "bytes": 512
+    },
+    {
+      "name": "joint_fuse.weight",
+      "shape": [
+        256,
+        512
+      ],
+      "offset": 30999716,
+      "bytes": 262144
+    },
+    {
+      "name": "kv_mem.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "offset": 31261860,
+      "bytes": 262144
+    },
+    {
+      "name": "mem_norm.weight",
+      "shape": [
+        256
+      ],
+      "offset": 31524004,
+      "bytes": 512
+    },
+    {
+      "name": "mem_out.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset": 31524516,
+      "bytes": 131072
+    },
+    {
+      "name": "pred_head.bias",
+      "shape": [
+        256
+      ],
+      "offset": 31655588,
+      "bytes": 512
+    },
+    {
+      "name": "pred_head.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset": 31656100,
+      "bytes": 131072
+    },
+    {
+      "name": "pred_norm.weight",
+      "shape": [
+        256
+      ],
+      "offset": 31787172,
+      "bytes": 512
+    },
+    {
+      "name": "priv_encoder.down.bias",
+      "shape": [
+        256
+      ],
+      "offset": 31787684,
+      "bytes": 512
+    },
+    {
+      "name": "priv_encoder.down.weight",
+      "shape": [
+        256,
+        512
+      ],
+      "offset": 31788196,
+      "bytes": 262144
+    },
+    {
+      "name": "priv_encoder.gate.bias",
+      "shape": [
+        512
+      ],
+      "offset": 32050340,
+      "bytes": 1024
+    },
+    {
+      "name": "priv_encoder.gate.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "offset": 32051364,
+      "bytes": 262144
+    },
+    {
+      "name": "priv_encoder.in_proj.bias",
+      "shape": [
+        256
+      ],
+      "offset": 32313508,
+      "bytes": 512
+    },
+    {
+      "name": "priv_encoder.in_proj.weight",
+      "shape": [
+        256,
+        38
+      ],
+      "offset": 32314020,
+      "bytes": 19456
+    },
+    {
+      "name": "priv_encoder.norm1.weight",
+      "shape": [
+        256
+      ],
+      "offset": 32333476,
+      "bytes": 512
+    },
+    {
+      "name": "priv_encoder.norm2.weight",
+      "shape": [
+        256
+      ],
+      "offset": 32333988,
+      "bytes": 512
+    },
+    {
+      "name": "priv_encoder.out_proj.bias",
+      "shape": [
+        256
+      ],
+      "offset": 32334500,
+      "bytes": 512
+    },
+    {
+      "name": "priv_encoder.out_proj.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset": 32335012,
+      "bytes": 131072
+    },
+    {
+      "name": "priv_encoder.up.bias",
+      "shape": [
+        512
+      ],
+      "offset": 32466084,
+      "bytes": 1024
+    },
+    {
+      "name": "priv_encoder.up.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "offset": 32467108,
+      "bytes": 262144
+    },
+    {
+      "name": "priv_hist.dur_embed.bias",
+      "shape": [
+        256
+      ],
+      "offset": 32729252,
+      "bytes": 512
+    },
+    {
+      "name": "priv_hist.dur_embed.weight",
+      "shape": [
+        256,
+        1
+      ],
+      "offset": 32729764,
+      "bytes": 512
+    },
+    {
+      "name": "priv_hist.priv_gru.bias_hh",
+      "shape": [
+        192
+      ],
+      "offset": 32730276,
+      "bytes": 384
+    },
+    {
+      "name": "priv_hist.priv_gru.bias_ih",
+      "shape": [
+        192
+      ],
+      "offset": 32730660,
+      "bytes": 384
+    },
+    {
+      "name": "priv_hist.priv_gru.weight_hh",
+      "shape": [
+        192,
+        64
+      ],
+      "offset": 32731044,
+      "bytes": 24576
+    },
+    {
+      "name": "priv_hist.priv_gru.weight_ih",
+      "shape": [
+        192,
+        89
+      ],
+      "offset": 32755620,
+      "bytes": 34176
+    },
+    {
+      "name": "priv_hist.priv_out.bias",
+      "shape": [
+        256
+      ],
+      "offset": 32789796,
+      "bytes": 512
+    },
+    {
+      "name": "priv_hist.priv_out.weight",
+      "shape": [
+        256,
+        64
+      ],
+      "offset": 32790308,
+      "bytes": 32768
+    },
+    {
+      "name": "priv_hist.receipt_gru.bias_hh",
+      "shape": [
+        48
+      ],
+      "offset": 32823076,
+      "bytes": 96
+    },
+    {
+      "name": "priv_hist.receipt_gru.bias_ih",
+      "shape": [
+        48
+      ],
+      "offset": 32823172,
+      "bytes": 96
+    },
+    {
+      "name": "priv_hist.receipt_gru.weight_hh",
+      "shape": [
+        48,
+        16
+      ],
+      "offset": 32823268,
+      "bytes": 1536
+    },
+    {
+      "name": "priv_hist.receipt_gru.weight_ih",
+      "shape": [
+        48,
+        14
+      ],
+      "offset": 32824804,
+      "bytes": 1344
+    },
+    {
+      "name": "q_mem.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset": 32826148,
+      "bytes": 131072
+    },
+    {
+      "name": "readout.coin_mlp.0.weight",
+      "shape": [
+        574
+      ],
+      "offset": 32957220,
+      "bytes": 1148
+    },
+    {
+      "name": "readout.coin_mlp.1.bias",
+      "shape": [
+        384
+      ],
+      "offset": 32958368,
+      "bytes": 768
+    },
+    {
+      "name": "readout.coin_mlp.1.weight",
+      "shape": [
+        384,
+        574
+      ],
+      "offset": 32959136,
+      "bytes": 440832
+    },
+    {
+      "name": "readout.coin_mlp.3.bias",
+      "shape": [
+        14
+      ],
+      "offset": 33399968,
+      "bytes": 28
+    },
+    {
+      "name": "readout.coin_mlp.3.weight",
+      "shape": [
+        14,
+        384
+      ],
+      "offset": 33399996,
+      "bytes": 10752
+    },
+    {
+      "name": "readout.wallet_mlp.0.weight",
+      "shape": [
+        574
+      ],
+      "offset": 33410748,
+      "bytes": 1148
+    },
+    {
+      "name": "readout.wallet_mlp.1.bias",
+      "shape": [
+        384
+      ],
+      "offset": 33411896,
+      "bytes": 768
+    },
+    {
+      "name": "readout.wallet_mlp.1.weight",
+      "shape": [
+        384,
+        574
+      ],
+      "offset": 33412664,
+      "bytes": 440832
+    },
+    {
+      "name": "readout.wallet_mlp.3.bias",
+      "shape": [
+        14
+      ],
+      "offset": 33853496,
+      "bytes": 28
+    },
+    {
+      "name": "readout.wallet_mlp.3.weight",
+      "shape": [
+        14,
+        384
+      ],
+      "offset": 33853524,
+      "bytes": 10752
+    },
+    {
+      "name": "sigreg.phi",
+      "shape": [
+        17
+      ],
+      "offset": 33864276,
+      "bytes": 34
+    },
+    {
+      "name": "sigreg.t",
+      "shape": [
+        17
+      ],
+      "offset": 33864310,
+      "bytes": 34
+    },
+    {
+      "name": "sigreg.weights",
+      "shape": [
+        17
+      ],
+      "offset": 33864344,
+      "bytes": 34
+    },
+    {
+      "name": "wsp.G",
+      "shape": [
+        16,
+        48
+      ],
+      "offset": 33864378,
+      "bytes": 1536
+    },
+    {
+      "name": "wsp.P",
+      "shape": [
+        16,
+        48
+      ],
+      "offset": 33865914,
+      "bytes": 1536
+    },
+    {
+      "name": "wsp.U",
+      "shape": [
+        256,
+        16
+      ],
+      "offset": 33867450,
+      "bytes": 8192
+    },
+    {
+      "name": "wsp.V",
+      "shape": [
+        256,
+        16
+      ],
+      "offset": 33875642,
+      "bytes": 8192
+    },
+    {
+      "name": "wsp.keep_vec",
+      "shape": [
+        24
+      ],
+      "offset": 33883834,
+      "bytes": 48
+    },
+    {
+      "name": "dp_head.mlp.0.weight",
+      "shape": [
+        577
+      ],
+      "offset": 33883882,
+      "bytes": 1154
+    },
+    {
+      "name": "dp_head.mlp.1.bias",
+      "shape": [
+        384
+      ],
+      "offset": 33885036,
+      "bytes": 768
+    },
+    {
+      "name": "dp_head.mlp.1.weight",
+      "shape": [
+        384,
+        577
+      ],
+      "offset": 33885804,
+      "bytes": 443136
+    },
+    {
+      "name": "dp_head.mlp.3.bias",
+      "shape": [
+        192
+      ],
+      "offset": 34328940,
+      "bytes": 384
+    },
+    {
+      "name": "dp_head.mlp.3.weight",
+      "shape": [
+        192,
+        384
+      ],
+      "offset": 34329324,
+      "bytes": 147456
+    },
+    {
+      "name": "dp_head.mlp.5.bias",
+      "shape": [
+        14
+      ],
+      "offset": 34476780,
+      "bytes": 28
+    },
+    {
+      "name": "dp_head.mlp.5.weight",
+      "shape": [
+        14,
+        192
+      ],
+      "offset": 34476808,
+      "bytes": 5376
+    },
+    {
+      "name": "mkt_mean",
+      "shape": [
+        66
+      ],
+      "dtype": "f32",
+      "offset": 34482184,
+      "bytes": 264
+    },
+    {
+      "name": "mkt_std",
+      "shape": [
+        66
+      ],
+      "dtype": "f32",
+      "offset": 34482448,
+      "bytes": 264
+    },
+    {
+      "name": "news_mean",
+      "shape": [
+        21
+      ],
+      "dtype": "f32",
+      "offset": 34482712,
+      "bytes": 84
+    },
+    {
+      "name": "news_std",
+      "shape": [
+        21
+      ],
+      "dtype": "f32",
+      "offset": 34482796,
+      "bytes": 84
+    }
+  ]
+}
