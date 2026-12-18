@@ -1,19 +1,19 @@
 {
   "schema": "leworld-v2.5",
-  "name": "LeWorldModel V2.6 DP-Bellman (C_plus_dp_optimal_traj)",
+  "name": "LeWorldModel V2.6 DP-Bellman (C_v27_bellman150s_confounder2f)",
   "model_dir": "hjepa_leworld_v25/",
   "trainable_params": 17241092,
   "dp_head_params": 299151,
   "v26_dp_bellman": true,
-  "weights_sha256": "0a7ee8363d405634e9c2d9b2221c42a130454a42a9b8f77311e6d03571a2f6b6",
-  "version": "0a7ee8363d40",
+  "weights_sha256": "441e0070769d6db92a730cfbf0ac39e5cb505d949d8315cfbd5e11ffcbdc4a47",
+  "version": "441e0070769d",
   "total_bytes": 34482880,
   "encrypted": true,
   "shards": [
-    "weights-0a7ee8363d40-s0.enc",
-    "weights-0a7ee8363d40-s1.enc"
+    "weights-441e0070769d-s0.enc",
+    "weights-441e0070769d-s1.enc"
   ],
-  "pin_file": "pin-0a7ee8363d40-v1.json",
+  "pin_file": "pin-441e0070769d-v1.json",
   "in_dim": 66,
   "news_dim": 21,
   "priv_dim": 38,
