@@ -1,0 +1,243 @@
+{
+  "schema": "v26-live-stream-v1",
+  "updated_at_iso": "2026-12-18T23:34:01+01:00",
+  "updated_at_ms": 1797633241043,
+  "status": "STOPPED",
+  "status_note": "Desk sauber beendet",
+  "model_name": "V2.8 Closed-Loop Expectimax 1h LeWM (C_v28_world_model_iql_mpc)",
+  "model_checkpoint": "C_v28_world_model_iql_mpc.pt (007f4d6b5f765431)",
+  "wallet_address": "0xF1112b10eE5b27e18bFdbCE7496909aB4319D25F",
+  "deadline_madrid_iso": "2026-12-19T00:00:00+01:00",
+  "deadline_ms": 1797634800000,
+  "initial_equity_usdc": 21.225238,
+  "current_equity_usdc": 21.225238,
+  "drawdown_usdc": 0.0,
+  "max_loss_usdc": 5.0,
+  "flatten_trigger_usdc": 4.5,
+  "realized_pnl_usdc": 0.0,
+  "unrealized_pnl_usdc": 0.0,
+  "fees_usdc": 0.0,
+  "leverage": 3,
+  "open_positions": [],
+  "resting_orders": [],
+  "recent_fills": [],
+  "trades_count": 0,
+  "model_thoughts": {
+    "chosen": "LIM_A_20bp:AVAX($10.2)",
+    "chosen_q_causal_bp": 53.691,
+    "keep_q_causal_bp": 158.99,
+    "fwp_mem_norm": 1.2454,
+    "cusum_alarm": false,
+    "top_candidates": [
+      {
+        "name": "ASK_4bp",
+        "coin": "AVAX",
+        "q_causal_bp": 236.263,
+        "p_bid_fill": 0.0,
+        "p_ask_fill": 0.4922,
+        "p_ruin": 0.0054
+      },
+      {
+        "name": "ASK_4bp",
+        "coin": "XRP",
+        "q_causal_bp": 234.728,
+        "p_bid_fill": 0.0,
+        "p_ask_fill": 0.4355,
+        "p_ruin": 0.0054
+      },
+      {
+        "name": "ASK_4bp",
+        "coin": "WIF",
+        "q_causal_bp": 234.584,
+        "p_bid_fill": 0.0,
+        "p_ask_fill": 0.404,
+        "p_ruin": 0.0053
+      },
+      {
+        "name": "ASK_4bp",
+        "coin": "LINK",
+        "q_causal_bp": 234.067,
+        "p_bid_fill": 0.0,
+        "p_ask_fill": 0.5039,
+        "p_ruin": 0.0054
+      },
+      {
+        "name": "ASK_4bp",
+        "coin": "SUI",
+        "q_causal_bp": 215.627,
+        "p_bid_fill": 0.0,
+        "p_ask_fill": 0.3486,
+        "p_ruin": 0.0044
+      },
+      {
+        "name": "ASK_4bp",
+        "coin": "ETC",
+        "q_causal_bp": 213.841,
+        "p_bid_fill": 0.0,
+        "p_ask_fill": 0.3272,
+        "p_ruin": 0.0043
+      },
+      {
+        "name": "ASK_4bp",
+        "coin": "DOGE",
+        "q_causal_bp": 213.837,
+        "p_bid_fill": 0.0,
+        "p_ask_fill": 0.4545,
+        "p_ruin": 0.0045
+      },
+      {
+        "name": "ASK_4bp",
+        "coin": "HYPE",
+        "q_causal_bp": 213.296,
+        "p_bid_fill": 0.0,
+        "p_ask_fill": 0.8434,
+        "p_ruin": 0.0045
+      }
+    ],
+    "signals_by_coin": {
+      "ETH": {
+        "score_bp": 49.715,
+        "regime": "normal",
+        "action": "ASK"
+      },
+      "kPEPE": {
+        "score_bp": 47.314,
+        "regime": "normal",
+        "action": "ASK"
+      },
+      "FARTCOIN": {
+        "score_bp": 48.616,
+        "regime": "normal",
+        "action": "ASK"
+      },
+      "SOL": {
+        "score_bp": 48.876,
+        "regime": "normal",
+        "action": "ASK"
+      },
+      "ETC": {
+        "score_bp": 58.888,
+        "regime": "normal",
+        "action": "ASK"
+      },
+      "HYPE": {
+        "score_bp": 58.342,
+        "regime": "normal",
+        "action": "ASK"
+      },
+      "SUI": {
+        "score_bp": 60.673,
+        "regime": "normal",
+        "action": "ASK"
+      },
+      "DOGE": {
+        "score_bp": 58.883,
+        "regime": "normal",
+        "action": "ASK"
+      },
+      "XRP": {
+        "score_bp": 64.808,
+        "regime": "normal",
+        "action": "ASK"
+      },
+      "AVAX": {
+        "score_bp": 66.343,
+        "regime": "normal",
+        "action": "ASK"
+      },
+      "LINK": {
+        "score_bp": 64.147,
+        "regime": "normal",
+        "action": "ASK"
+      },
+      "WIF": {
+        "score_bp": 64.664,
+        "regime": "normal",
+        "action": "ASK"
+      },
+      "LTC": {
+        "score_bp": 50.195,
+        "regime": "normal",
+        "action": "ASK"
+      },
+      "STRK": {
+        "score_bp": 50.538,
+        "regime": "normal",
+        "action": "ASK"
+      },
+      "ENA": {
+        "score_bp": 49.101,
+        "regime": "normal",
+        "action": "ASK"
+      },
+      "TRUMP": {
+        "score_bp": 49.755,
+        "regime": "normal",
+        "action": "ASK"
+      },
+      "WLFI": {
+        "score_bp": 52.706,
+        "regime": "normal",
+        "action": "ASK"
+      },
+      "INIT": {
+        "score_bp": 54.076,
+        "regime": "normal",
+        "action": "ASK"
+      },
+      "PUMP": {
+        "score_bp": 51.528,
+        "regime": "normal",
+        "action": "ASK"
+      }
+    }
+  },
+  "dp_audit": {
+    "updated_at_iso": "2026-12-18T23:33:37+01:00",
+    "actual_live_log_w_bp": 0.0,
+    "portfolio_single_leg_taker_dp_bp": 7938.58,
+    "regret_bp": 7938.58,
+    "alts_mean_taker_dp_bp": 1322.8,
+    "alts_mean_maker_dp_bp": 1251.41,
+    "btc_taker_dp_bp": 657.0,
+    "captured_count": 0,
+    "missed_count": 460,
+    "top_missed": [
+      {
+        "coin": "INIT",
+        "side": "SHORT",
+        "entry_iso": "18:47:44",
+        "net_log_w_bp": 197.48,
+        "reason": "HJEPA_THRESHOLD_OR_REACHABILITY"
+      },
+      {
+        "coin": "INIT",
+        "side": "SHORT",
+        "entry_iso": "19:03:28",
+        "net_log_w_bp": 148.41,
+        "reason": "HJEPA_THRESHOLD_OR_REACHABILITY"
+      },
+      {
+        "coin": "INIT",
+        "side": "SHORT",
+        "entry_iso": "21:24:44",
+        "net_log_w_bp": 115.93,
+        "reason": "V26_RUIN_OR_CUSUM_VETO"
+      },
+      {
+        "coin": "INIT",
+        "side": "LONG",
+        "entry_iso": "19:45:29",
+        "net_log_w_bp": 112.39,
+        "reason": "HJEPA_THRESHOLD_OR_REACHABILITY"
+      },
+      {
+        "coin": "INIT",
+        "side": "LONG",
+        "entry_iso": "19:27:13",
+        "net_log_w_bp": 112.27,
+        "reason": "V26_RUIN_OR_CUSUM_VETO"
+      }
+    ]
+  }
+}
