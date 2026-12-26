@@ -1,4 +1,4 @@
-const SHELL_CACHE = 'desk-shell-r31'
+const SHELL_CACHE = 'desk-shell-r32'
 const CORE_URLS = ['./', './index.html', './manifest.webmanifest']
 
 self.addEventListener('install', (event) => {
