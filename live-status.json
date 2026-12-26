@@ -1,0 +1,566 @@
+{
+  "schema": "live-stream-v2",
+  "planning_ready": false,
+  "planning_schema_version": 2,
+  "planning_status": "wallet_revision_changed",
+  "planning_valid_until_s": null,
+  "planner_engine": null,
+  "model_profile": "live",
+  "selected_policy_decision_depth": null,
+  "news_telemetry": {
+    "schema_version": 1,
+    "source": "feed",
+    "status": "observed",
+    "observed": true,
+    "decision_id": "dec-26049-1798280189188",
+    "cut_wall_ms": 1798280189188,
+    "news_dim": 21,
+    "history_bins": 4976,
+    "observed_markets": 30,
+    "required_markets": 30,
+    "last_poll_wall_ms": 1798280183990,
+    "last_event_wall_ms": 1798276893984,
+    "last_poll_age_ms": 7828,
+    "arrival_count_bin": 0,
+    "invalid_records": 0,
+    "duplicate_records": 0,
+    "future_records_buffered": 0,
+    "causal": true,
+    "model_input_verified": true,
+    "by_coin": {
+      "BTC": {
+        "observed_60s": true,
+        "arrival": false,
+        "severity_60s": 0.0,
+        "direction_60s": 0,
+        "macro_60s": false,
+        "count_600s": 0,
+        "count_1200s": 0,
+        "count_1800s": 0
+      },
+      "ETH": {
+        "observed_60s": true,
+        "arrival": false,
+        "severity_60s": 0.0,
+        "direction_60s": 0,
+        "macro_60s": false,
+        "count_600s": 0,
+        "count_1200s": 0,
+        "count_1800s": 0
+      },
+      "kPEPE": {
+        "observed_60s": true,
+        "arrival": false,
+        "severity_60s": 0.0,
+        "direction_60s": 0,
+        "macro_60s": false,
+        "count_600s": 0,
+        "count_1200s": 0,
+        "count_1800s": 0
+      },
+      "FARTCOIN": {
+        "observed_60s": true,
+        "arrival": false,
+        "severity_60s": 0.0,
+        "direction_60s": 0,
+        "macro_60s": false,
+        "count_600s": 0,
+        "count_1200s": 0,
+        "count_1800s": 0
+      },
+      "SOL": {
+        "observed_60s": true,
+        "arrival": false,
+        "severity_60s": 0.0,
+        "direction_60s": 0,
+        "macro_60s": false,
+        "count_600s": 0,
+        "count_1200s": 0,
+        "count_1800s": 0
+      },
+      "ETC": {
+        "observed_60s": true,
+        "arrival": false,
+        "severity_60s": 0.0,
+        "direction_60s": 0,
+        "macro_60s": false,
+        "count_600s": 0,
+        "count_1200s": 0,
+        "count_1800s": 0
+      },
+      "HYPE": {
+        "observed_60s": true,
+        "arrival": false,
+        "severity_60s": 0.0,
+        "direction_60s": 0,
+        "macro_60s": false,
+        "count_600s": 0,
+        "count_1200s": 0,
+        "count_1800s": 0
+      },
+      "SUI": {
+        "observed_60s": true,
+        "arrival": false,
+        "severity_60s": 0.0,
+        "direction_60s": 0,
+        "macro_60s": false,
+        "count_600s": 0,
+        "count_1200s": 0,
+        "count_1800s": 0
+      },
+      "DOGE": {
+        "observed_60s": true,
+        "arrival": false,
+        "severity_60s": 0.0,
+        "direction_60s": 0,
+        "macro_60s": false,
+        "count_600s": 0,
+        "count_1200s": 0,
+        "count_1800s": 0
+      },
+      "XRP": {
+        "observed_60s": true,
+        "arrival": false,
+        "severity_60s": 0.0,
+        "direction_60s": 0,
+        "macro_60s": false,
+        "count_600s": 0,
+        "count_1200s": 0,
+        "count_1800s": 0
+      },
+      "AVAX": {
+        "observed_60s": true,
+        "arrival": false,
+        "severity_60s": 0.0,
+        "direction_60s": 0,
+        "macro_60s": false,
+        "count_600s": 0,
+        "count_1200s": 0,
+        "count_1800s": 0
+      },
+      "LINK": {
+        "observed_60s": true,
+        "arrival": false,
+        "severity_60s": 0.0,
+        "direction_60s": 0,
+        "macro_60s": false,
+        "count_600s": 0,
+        "count_1200s": 0,
+        "count_1800s": 0
+      },
+      "WIF": {
+        "observed_60s": true,
+        "arrival": false,
+        "severity_60s": 0.0,
+        "direction_60s": 0,
+        "macro_60s": false,
+        "count_600s": 0,
+        "count_1200s": 0,
+        "count_1800s": 0
+      },
+      "LTC": {
+        "observed_60s": true,
+        "arrival": false,
+        "severity_60s": 0.0,
+        "direction_60s": 0,
+        "macro_60s": false,
+        "count_600s": 0,
+        "count_1200s": 0,
+        "count_1800s": 0
+      },
+      "STRK": {
+        "observed_60s": true,
+        "arrival": false,
+        "severity_60s": 0.0,
+        "direction_60s": 0,
+        "macro_60s": false,
+        "count_600s": 0,
+        "count_1200s": 0,
+        "count_1800s": 0
+      },
+      "ENA": {
+        "observed_60s": true,
+        "arrival": false,
+        "severity_60s": 0.0,
+        "direction_60s": 0,
+        "macro_60s": false,
+        "count_600s": 0,
+        "count_1200s": 0,
+        "count_1800s": 0
+      },
+      "TRUMP": {
+        "observed_60s": true,
+        "arrival": false,
+        "severity_60s": 0.0,
+        "direction_60s": 0,
+        "macro_60s": false,
+        "count_600s": 0,
+        "count_1200s": 0,
+        "count_1800s": 0
+      },
+      "WLFI": {
+        "observed_60s": true,
+        "arrival": false,
+        "severity_60s": 0.0,
+        "direction_60s": 0,
+        "macro_60s": false,
+        "count_600s": 0,
+        "count_1200s": 0,
+        "count_1800s": 0
+      },
+      "INIT": {
+        "observed_60s": true,
+        "arrival": false,
+        "severity_60s": 0.0,
+        "direction_60s": 0,
+        "macro_60s": false,
+        "count_600s": 0,
+        "count_1200s": 0,
+        "count_1800s": 0
+      },
+      "PUMP": {
+        "observed_60s": true,
+        "arrival": false,
+        "severity_60s": 0.0,
+        "direction_60s": 0,
+        "macro_60s": false,
+        "count_600s": 0,
+        "count_1200s": 0,
+        "count_1800s": 0
+      },
+      "XPL": {
+        "observed_60s": true,
+        "arrival": false,
+        "severity_60s": 0.0,
+        "direction_60s": 0,
+        "macro_60s": false,
+        "count_600s": 0,
+        "count_1200s": 0,
+        "count_1800s": 0
+      },
+      "MOVE": {
+        "observed_60s": true,
+        "arrival": false,
+        "severity_60s": 0.0,
+        "direction_60s": 0,
+        "macro_60s": false,
+        "count_600s": 0,
+        "count_1200s": 0,
+        "count_1800s": 0
+      },
+      "SUPER": {
+        "observed_60s": true,
+        "arrival": false,
+        "severity_60s": 0.0,
+        "direction_60s": 0,
+        "macro_60s": false,
+        "count_600s": 0,
+        "count_1200s": 0,
+        "count_1800s": 0
+      },
+      "USELESS": {
+        "observed_60s": true,
+        "arrival": false,
+        "severity_60s": 0.0,
+        "direction_60s": 0,
+        "macro_60s": false,
+        "count_600s": 0,
+        "count_1200s": 0,
+        "count_1800s": 0
+      }
+    }
+  },
+  "wallet_observation": {
+    "wallet_revision": 175,
+    "last_exec_seq": 143,
+    "observed_ms": 1798280184798,
+    "complete": true,
+    "status": "admitted"
+  },
+  "live_activation_status": "BLOCKIERT",
+  "live_activation_reasons": [
+    "unverified_activation_certificate"
+  ],
+  "live_eligible": false,
+  "execution_authorized": false,
+  "updated_at_iso": "2026-12-26T11:16:31+01:00",
+  "updated_at_ms": 1798280191818,
+  "status": "FLATTENING",
+  "status_note": "Stop/Flatten aktiv",
+  "model_name": "Live Strategy",
+  "wallet_address": "0xF1112b10eE5b27e18bFdbCE7496909aB4319D25F",
+  "deadline_madrid_iso": "2026-12-28T23:00:00+01:00",
+  "deadline_ms": 1798495200000,
+  "initial_equity_usdc": 15.124123,
+  "current_equity_usdc": 14.917783,
+  "drawdown_usdc": 0.20634,
+  "max_loss_usdc": 3.5,
+  "flatten_trigger_usdc": 3.0,
+  "realized_pnl_usdc": 0.0,
+  "unrealized_pnl_usdc": -0.09471,
+  "fees_usdc": 0.036817,
+  "leverage": 3,
+  "margin_mode": "isolated",
+  "open_positions": [
+    {
+      "coin": "ADA",
+      "side": "LONG",
+      "size": 79.0,
+      "entry_px": 0.12757,
+      "mark_px": 0.12659,
+      "upnl_usdc": -0.07742
+    },
+    {
+      "coin": "WIF",
+      "side": "LONG",
+      "size": 91.0,
+      "entry_px": 0.1128,
+      "mark_px": 0.11261,
+      "upnl_usdc": -0.01729
+    }
+  ],
+  "resting_orders": [
+    {
+      "coin": "ADA",
+      "side": "SELL",
+      "price": 0.12692,
+      "size": 79.0,
+      "reduce_only": false,
+      "cloid": "0x7d28a100f73d110d5c3bf26f77c4a38d"
+    },
+    {
+      "coin": "WIF",
+      "side": "SELL",
+      "price": 0.11329,
+      "size": 89.0,
+      "reduce_only": false,
+      "cloid": "0x7d28a10022ca2c1ec4d5480580797beb"
+    }
+  ],
+  "recent_fills": [
+    {
+      "time_ms": 1798268504455,
+      "coin": "STRK",
+      "side": "BUY",
+      "price": 0.06266,
+      "size": 183.5,
+      "fee_usdc": 0.005174,
+      "crossed": true,
+      "is_close": false,
+      "closed_pnl_usdc": 0.0
+    },
+    {
+      "time_ms": 1798268570021,
+      "coin": "STRK",
+      "side": "SELL",
+      "price": 0.06254,
+      "size": 183.5,
+      "fee_usdc": 0.001721,
+      "crossed": false,
+      "is_close": true,
+      "closed_pnl_usdc": -0.02202
+    },
+    {
+      "time_ms": 1798269899858,
+      "coin": "HYPE",
+      "side": "BUY",
+      "price": 69.111,
+      "size": 0.15,
+      "fee_usdc": 0.004664,
+      "crossed": true,
+      "is_close": false,
+      "closed_pnl_usdc": 0.0
+    },
+    {
+      "time_ms": 1798270484734,
+      "coin": "HYPE",
+      "side": "BUY",
+      "price": 68.964,
+      "size": 0.17,
+      "fee_usdc": 0.005275,
+      "crossed": true,
+      "is_close": false,
+      "closed_pnl_usdc": 0.0
+    },
+    {
+      "time_ms": 1798270775111,
+      "coin": "STRK",
+      "side": "BUY",
+      "price": 0.06203,
+      "size": 285.6,
+      "fee_usdc": 0.002657,
+      "crossed": false,
+      "is_close": false,
+      "closed_pnl_usdc": 0.0
+    },
+    {
+      "time_ms": 1798271142720,
+      "coin": "STRK",
+      "side": "SELL",
+      "price": 0.06192,
+      "size": 161.5,
+      "fee_usdc": 0.0015,
+      "crossed": false,
+      "is_close": true,
+      "closed_pnl_usdc": -0.017765
+    },
+    {
+      "time_ms": 1798271264552,
+      "coin": "STRK",
+      "side": "BUY",
+      "price": 0.06182,
+      "size": 161.8,
+      "fee_usdc": 0.0015,
+      "crossed": false,
+      "is_close": false,
+      "closed_pnl_usdc": 0.0
+    },
+    {
+      "time_ms": 1798272751854,
+      "coin": "STRK",
+      "side": "SELL",
+      "price": 0.06182,
+      "size": 161.8,
+      "fee_usdc": 0.0015,
+      "crossed": false,
+      "is_close": true,
+      "closed_pnl_usdc": -0.014562
+    },
+    {
+      "time_ms": 1798273219211,
+      "coin": "STRK",
+      "side": "SELL",
+      "price": 0.06156,
+      "size": 124.1,
+      "fee_usdc": 0.003437,
+      "crossed": true,
+      "is_close": true,
+      "closed_pnl_usdc": -0.043435
+    },
+    {
+      "time_ms": 1798273574712,
+      "coin": "HYPE",
+      "side": "SELL",
+      "price": 69.04,
+      "size": 0.16,
+      "fee_usdc": 0.001656,
+      "crossed": false,
+      "is_close": true,
+      "closed_pnl_usdc": 0.001136
+    },
+    {
+      "time_ms": 1798274082318,
+      "coin": "ADA",
+      "side": "BUY",
+      "price": 0.12757,
+      "size": 79.0,
+      "fee_usdc": 0.004535,
+      "crossed": true,
+      "is_close": false,
+      "closed_pnl_usdc": 0.0
+    },
+    {
+      "time_ms": 1798275282702,
+      "coin": "HYPE",
+      "side": "SELL",
+      "price": 69.162,
+      "size": 0.15,
+      "fee_usdc": 0.001556,
+      "crossed": false,
+      "is_close": true,
+      "closed_pnl_usdc": 0.019365
+    },
+    {
+      "time_ms": 1798275282702,
+      "coin": "HYPE",
+      "side": "SELL",
+      "price": 69.162,
+      "size": 0.01,
+      "fee_usdc": 0.000103,
+      "crossed": false,
+      "is_close": true,
+      "closed_pnl_usdc": 0.001291
+    },
+    {
+      "time_ms": 1798278593708,
+      "coin": "WIF",
+      "side": "BUY",
+      "price": 0.1128,
+      "size": 91.0,
+      "fee_usdc": 0.001539,
+      "crossed": false,
+      "is_close": false,
+      "closed_pnl_usdc": 0.0
+    }
+  ],
+  "recent_fills_source": "exchange",
+  "trades_count": 14,
+  "decision_stability": {
+    "cadence_ms": 500,
+    "cuts": 8629,
+    "flips": 767,
+    "flip_rate": 0.0889,
+    "mean_q_jitter_bp": 1.689
+  },
+  "desk_last_decision": {
+    "action": "CANCEL_A:ETC",
+    "coin": ""
+  },
+  "perf_audit": {
+    "updated_at_iso": "2026-12-26T11:16:09+01:00",
+    "actual_live_log_w_bp": -141.93,
+    "portfolio_ref_taker_bp": 13706.55,
+    "regret_bp": 13848.48,
+    "alts_ref_taker_bp": 1140.51,
+    "alts_ref_maker_bp": 1031.3,
+    "btc_ref_taker_bp": 249.54,
+    "captured_count": 0,
+    "missed_count": 317,
+    "top_missed": [
+      {
+        "coin": "INIT",
+        "side": "SHORT",
+        "entry_iso": "10:04:28",
+        "net_log_w_bp": 461.86,
+        "reason": "NO_COIN_DIAGNOSTIC"
+      },
+      {
+        "coin": "INIT",
+        "side": "LONG",
+        "entry_iso": "08:05:59",
+        "net_log_w_bp": 316.69,
+        "reason": "NO_COIN_DIAGNOSTIC"
+      },
+      {
+        "coin": "INIT",
+        "side": "LONG",
+        "entry_iso": "09:05:14",
+        "net_log_w_bp": 259.37,
+        "reason": "NO_COIN_DIAGNOSTIC"
+      },
+      {
+        "coin": "INIT",
+        "side": "LONG",
+        "entry_iso": "10:12:29",
+        "net_log_w_bp": 247.14,
+        "reason": "PLANNER_NOT_READY"
+      },
+      {
+        "coin": "INIT",
+        "side": "SHORT",
+        "entry_iso": "09:03:29",
+        "net_log_w_bp": 224.27,
+        "reason": "NO_COIN_DIAGNOSTIC"
+      }
+    ],
+    "reason_counts": {
+      "NO_RECENT_DECISION": 2,
+      "NO_COIN_DIAGNOSTIC": 272,
+      "PLANNER_NOT_READY": 43
+    },
+    "fills_status": "complete_ledger",
+    "misses_verified": false,
+    "equity_status": "observed",
+    "last_cut_ms": 1798280160879
+  }
+}
